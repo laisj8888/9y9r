@@ -6,20 +6,6 @@ log-level: info
 proxies:
 - name: 🇪🇪 EE 01 - xiaohe
   type: vless
-  server: 153.56.171.216
-  port: 443
-  uuid: 92e8d9dc-8e3b-4f81-a278-d18c6bf1b962
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: app-base-njw3ky.pages.dev
-  network: ws
-  ws-opts:
-    path: /ws?ip=153.56.171.216:443
-    headers:
-      Host: app-base-njw3ky.pages.dev
-- name: 🇪🇪 EE 02 - xiaohe
-  type: vless
   server: 5d0319t.nl7.h1clayd.click
   port: 443
   uuid: cda0862a-0f87-4be9-8ed8-1d0c9e382839
@@ -36,13 +22,11 @@ proxy-groups:
   proxies:
   - AUTO
   - 🇪🇪 EE 01 - xiaohe
-  - 🇪🇪 EE 02 - xiaohe
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
   interval: 300
   proxies:
   - 🇪🇪 EE 01 - xiaohe
-  - 🇪🇪 EE 02 - xiaohe
 rules:
 - MATCH,PROXIES
