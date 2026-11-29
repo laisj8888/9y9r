@@ -9,27 +9,6 @@ proxies:
   server: 20.238.51.38
   port: 443
   cipher: chacha20-ietf-poly1305
-  password: TGWCOjtTPR2qJFrF
-  udp: true
-- name: 🇮🇪 IE 02 - xiaohe
-  type: ss
-  server: 20.238.51.38
-  port: 443
-  cipher: chacha20-ietf-poly1305
-  password: TGWCOjtTPR2qJFrF
-  udp: true
-- name: 🇮🇪 IE 03 - xiaohe
-  type: ss
-  server: 20.238.51.38
-  port: 443
-  cipher: chacha20-ietf-poly1305
-  password: i7Tu4lelgmoMDEVd
-  udp: true
-- name: 🇮🇪 IE 04 - xiaohe
-  type: ss
-  server: 20.238.51.38
-  port: 443
-  cipher: chacha20-ietf-poly1305
   password: i7Tu4lelgmoMDEVd
   udp: true
 proxy-groups:
@@ -38,17 +17,11 @@ proxy-groups:
   proxies:
   - AUTO
   - 🇮🇪 IE 01 - xiaohe
-  - 🇮🇪 IE 02 - xiaohe
-  - 🇮🇪 IE 03 - xiaohe
-  - 🇮🇪 IE 04 - xiaohe
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
   interval: 300
   proxies:
   - 🇮🇪 IE 01 - xiaohe
-  - 🇮🇪 IE 02 - xiaohe
-  - 🇮🇪 IE 03 - xiaohe
-  - 🇮🇪 IE 04 - xiaohe
 rules:
 - MATCH,PROXIES

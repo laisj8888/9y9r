@@ -5,25 +5,25 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇹🇷 土耳其 (Turkey) 01 - xiaohe
+  type: ss
+  server: tr.subscriptionservice.ir
+  port: 2089
+  cipher: chacha20-ietf-poly1305
+  password: T199MCnogZBKi0QJdcSgUnoL3U9wl7t1
+  udp: true
+- name: 🇹🇷 土耳其 (Turkey) 02 - xiaohe
   type: vless
-  server: v1.nimbaha13.ir
-  port: 8880
-  uuid: 704dfa87-26d2-4535-acb9-348a71c453bb
+  server: 188.132.174.62
+  port: 42238
+  uuid: d63b4d0c-dbec-403a-8597-8b4ab557337d
   udp: true
   tls: false
   skip-cert-verify: true
   network: ws
   ws-opts:
-    path: /dcfrtt
+    path: /websocket
     headers:
-      Host: v1.nimbaha13.ir
-- name: 🇹🇷 土耳其 (Turkey) 02 - xiaohe
-  type: ss
-  server: tr.subscriptionservice.ir
-  port: 2089
-  cipher: chacha20-ietf-poly1305
-  password: lZZzfo1mqH7PqnloAogdi2XBhlgiofMy
-  udp: true
+      Host: 188.132.174.62
 - name: 🇹🇷 土耳其 (Turkey) 03 - xiaohe
   type: vless
   server: 188.132.174.62
@@ -38,19 +38,39 @@ proxies:
     headers:
       Host: 188.132.174.62
 - name: 🇹🇷 土耳其 (Turkey) 04 - xiaohe
+  type: ss
+  server: tr.subscriptionservice.ir
+  port: 2089
+  cipher: chacha20-ietf-poly1305
+  password: lZZzfo1mqH7PqnloAogdi2XBhlgiofMy
+  udp: true
+- name: 🇹🇷 土耳其 (Turkey) 05 - xiaohe
   type: vless
-  server: rezblheru5ds.8cznx9eeukls.workers.dev
+  server: 188.132.174.62
+  port: 42238
+  uuid: d63b4d0c-dbec-403a-8597-8b4ab557337d
+  udp: true
+  tls: false
+  skip-cert-verify: true
+  network: ws
+  ws-opts:
+    path: /websocket
+    headers:
+      Host: 188.132.174.62
+- name: 🇹🇷 土耳其 (Turkey) 06 - xiaohe
+  type: vless
+  server: still-bar-5702.vpnetwork3567.workers.dev
   port: 443
-  uuid: 50414e45-4c5f-5a45-5553-3491f38fc8f6
+  uuid: 963A4918-A630-29DA-A873-093CDF8AD784
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: rezblheru5ds.8cznx9eeukls.workers.dev
+  servername: still-bar-5702.vpnetwork3567.workers.dev
   network: ws
   ws-opts:
-    path: /stream/PANEL_ZEUS/3491f38fc8f6/loc-0
+    path: /
     headers:
-      Host: rezblheru5ds.8cznx9eeukls.workers.dev
+      Host: still-bar-5702.vpnetwork3567.workers.dev
 proxy-groups:
 - name: PROXIES
   type: select
@@ -60,6 +80,8 @@ proxy-groups:
   - 🇹🇷 土耳其 (Turkey) 02 - xiaohe
   - 🇹🇷 土耳其 (Turkey) 03 - xiaohe
   - 🇹🇷 土耳其 (Turkey) 04 - xiaohe
+  - 🇹🇷 土耳其 (Turkey) 05 - xiaohe
+  - 🇹🇷 土耳其 (Turkey) 06 - xiaohe
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -69,5 +91,7 @@ proxy-groups:
   - 🇹🇷 土耳其 (Turkey) 02 - xiaohe
   - 🇹🇷 土耳其 (Turkey) 03 - xiaohe
   - 🇹🇷 土耳其 (Turkey) 04 - xiaohe
+  - 🇹🇷 土耳其 (Turkey) 05 - xiaohe
+  - 🇹🇷 土耳其 (Turkey) 06 - xiaohe
 rules:
 - MATCH,PROXIES
