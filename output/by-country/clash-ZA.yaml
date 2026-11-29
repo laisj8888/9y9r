@@ -5,6 +5,27 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇿🇦 ZA 01 - xiaohe
+  type: ss
+  server: 102.133.225.98
+  port: 443
+  cipher: chacha20-ietf-poly1305
+  password: S9EiLR0zdiyRJYTz
+  udp: true
+- name: 🇿🇦 ZA 02 - xiaohe
+  type: ss
+  server: 102.37.156.224
+  port: 443
+  cipher: chacha20-ietf-poly1305
+  password: aduB9HGxQHjA2SBMRjkHX6
+  udp: true
+- name: 🇿🇦 ZA 03 - xiaohe
+  type: ss
+  server: 102.133.165.160
+  port: 16233
+  cipher: chacha20-ietf-poly1305
+  password: Xsy8Ox4yOV3xLlpxtjzs3X
+  udp: true
+- name: 🇿🇦 ZA 04 - xiaohe
   type: vmess
   server: 16.28.28.15
   port: 443
@@ -20,21 +41,14 @@ proxies:
     path: /7788/about
     headers:
       Host: 16.28.28.15
-- name: 🇿🇦 ZA 02 - xiaohe
+- name: 🇿🇦 ZA 05 - xiaohe
   type: ss
-  server: 102.133.165.160
-  port: 16233
-  cipher: chacha20-ietf-poly1305
-  password: Xsy8Ox4yOV3xLlpxtjzs3X
-  udp: true
-- name: 🇿🇦 ZA 03 - xiaohe
-  type: ss
-  server: 102.37.156.224
+  server: 102.133.225.98
   port: 443
   cipher: chacha20-ietf-poly1305
-  password: aduB9HGxQHjA2SBMRjkHX6
+  password: VQGxWpXnkTbkwmFv
   udp: true
-- name: 🇿🇦 ZA 04 - xiaohe
+- name: 🇿🇦 ZA 06 - xiaohe
   type: ss
   server: 102.133.165.160
   port: 16233
@@ -50,6 +64,8 @@ proxy-groups:
   - 🇿🇦 ZA 02 - xiaohe
   - 🇿🇦 ZA 03 - xiaohe
   - 🇿🇦 ZA 04 - xiaohe
+  - 🇿🇦 ZA 05 - xiaohe
+  - 🇿🇦 ZA 06 - xiaohe
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -59,5 +75,7 @@ proxy-groups:
   - 🇿🇦 ZA 02 - xiaohe
   - 🇿🇦 ZA 03 - xiaohe
   - 🇿🇦 ZA 04 - xiaohe
+  - 🇿🇦 ZA 05 - xiaohe
+  - 🇿🇦 ZA 06 - xiaohe
 rules:
 - MATCH,PROXIES
