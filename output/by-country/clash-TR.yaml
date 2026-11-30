@@ -5,44 +5,39 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇹🇷 土耳其 (Turkey) 01 - xiaohe
+  type: vless
+  server: 37.32.44.76
+  port: 443
+  uuid: deadfa24-decd-53ed-b188-17df774f2c56
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: asset.aparat.com
+  network: ws
+  ws-opts:
+    path: /pl/tr/10/l/w/7c2ie+VcbhljCIE9
+    headers:
+      Host: vod.ufduiudud.site
+- name: 🇹🇷 土耳其 (Turkey) 02 - xiaohe
   type: ss
   server: tr.subscriptionservice.ir
   port: 2089
   cipher: chacha20-ietf-poly1305
   password: T199MCnogZBKi0QJdcSgUnoL3U9wl7t1
   udp: true
-- name: 🇹🇷 土耳其 (Turkey) 02 - xiaohe
-  type: vless
-  server: 188.132.174.62
-  port: 42238
-  uuid: d63b4d0c-dbec-403a-8597-8b4ab557337d
-  udp: true
-  tls: false
-  skip-cert-verify: true
-  network: ws
-  ws-opts:
-    path: /websocket
-    headers:
-      Host: 188.132.174.62
 - name: 🇹🇷 土耳其 (Turkey) 03 - xiaohe
-  type: vless
-  server: 188.132.174.62
-  port: 42238
-  uuid: d63b4d0c-dbec-403a-8597-8b4ab557337d
-  udp: true
-  tls: false
-  skip-cert-verify: true
-  network: ws
-  ws-opts:
-    path: /websocket
-    headers:
-      Host: 188.132.174.62
-- name: 🇹🇷 土耳其 (Turkey) 04 - xiaohe
   type: ss
   server: tr.subscriptionservice.ir
   port: 2089
   cipher: chacha20-ietf-poly1305
   password: lZZzfo1mqH7PqnloAogdi2XBhlgiofMy
+  udp: true
+- name: 🇹🇷 土耳其 (Turkey) 04 - xiaohe
+  type: ss
+  server: 107.181.155.27
+  port: 2089
+  cipher: chacha20-ietf-poly1305
+  password: gE-xKyJBjelgHz2-vjexshOhTuxG-0h7
   udp: true
 - name: 🇹🇷 土耳其 (Turkey) 05 - xiaohe
   type: vless
@@ -59,18 +54,57 @@ proxies:
       Host: 188.132.174.62
 - name: 🇹🇷 土耳其 (Turkey) 06 - xiaohe
   type: vless
-  server: still-bar-5702.vpnetwork3567.workers.dev
+  server: rezblheru5ds.8cznx9eeukls.workers.dev
   port: 443
-  uuid: 963A4918-A630-29DA-A873-093CDF8AD784
+  uuid: 50414e45-4c5f-5a45-5553-3491f38fc8f6
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: still-bar-5702.vpnetwork3567.workers.dev
+  servername: rezblheru5ds.8cznx9eeukls.workers.dev
   network: ws
   ws-opts:
-    path: /
+    path: /stream/PANEL_ZEUS/3491f38fc8f6/loc-0
     headers:
-      Host: still-bar-5702.vpnetwork3567.workers.dev
+      Host: rezblheru5ds.8cznx9eeukls.workers.dev
+- name: 🇹🇷 土耳其 (Turkey) 07 - xiaohe
+  type: vless
+  server: 188.132.174.62
+  port: 42238
+  uuid: d63b4d0c-dbec-403a-8597-8b4ab557337d
+  udp: true
+  tls: false
+  skip-cert-verify: true
+  network: ws
+  ws-opts:
+    path: /websocket
+    headers:
+      Host: 188.132.174.62
+- name: 🇹🇷 土耳其 (Turkey) 08 - xiaohe
+  type: ss
+  server: tr.subscriptionservice.ir
+  port: 2089
+  cipher: chacha20-ietf-poly1305
+  password: lZZzfo1mqH7PqnloAogdi2XBhlgiofMy
+  udp: true
+- name: 🇹🇷 土耳其 (Turkey) 09 - xiaohe
+  type: vless
+  server: 45.92.143.5
+  port: 443
+  uuid: 32161ae2-1a2d-4016-b765-0057247b366c
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  reality-opts:
+    public-key: Vd3pjsGzKIyVcVp6wsY2L_Un1se_paWfSk_v6DQTIHE
+  servername: b2f3fet.tr2.h1clayd.click
+  client-fingerprint: firefox
+- name: 🇹🇷 土耳其 (Turkey) 10 - xiaohe
+  type: ss
+  server: 107.181.155.27
+  port: 2089
+  cipher: chacha20-ietf-poly1305
+  password: T199MCnogZBKi0QJdcSgUnoL3U9wl7t1
+  udp: true
 proxy-groups:
 - name: PROXIES
   type: select
@@ -82,6 +116,10 @@ proxy-groups:
   - 🇹🇷 土耳其 (Turkey) 04 - xiaohe
   - 🇹🇷 土耳其 (Turkey) 05 - xiaohe
   - 🇹🇷 土耳其 (Turkey) 06 - xiaohe
+  - 🇹🇷 土耳其 (Turkey) 07 - xiaohe
+  - 🇹🇷 土耳其 (Turkey) 08 - xiaohe
+  - 🇹🇷 土耳其 (Turkey) 09 - xiaohe
+  - 🇹🇷 土耳其 (Turkey) 10 - xiaohe
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -93,5 +131,9 @@ proxy-groups:
   - 🇹🇷 土耳其 (Turkey) 04 - xiaohe
   - 🇹🇷 土耳其 (Turkey) 05 - xiaohe
   - 🇹🇷 土耳其 (Turkey) 06 - xiaohe
+  - 🇹🇷 土耳其 (Turkey) 07 - xiaohe
+  - 🇹🇷 土耳其 (Turkey) 08 - xiaohe
+  - 🇹🇷 土耳其 (Turkey) 09 - xiaohe
+  - 🇹🇷 土耳其 (Turkey) 10 - xiaohe
 rules:
 - MATCH,PROXIES
