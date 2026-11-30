@@ -6,6 +6,27 @@ log-level: info
 proxies:
 - name: 🇹🇷 土耳其 (Turkey) 01 - xiaohe
   type: vless
+  server: 45.92.143.5
+  port: 443
+  uuid: 32161ae2-1a2d-4016-b765-0057247b366c
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  reality-opts:
+    public-key: Vd3pjsGzKIyVcVp6wsY2L_Un1se_paWfSk_v6DQTIHE
+  servername: b2f3fet.tr2.h1clayd.click
+  client-fingerprint: edge
+- name: 🇹🇷 土耳其 (Turkey) 02 - xiaohe
+  type: vless
+  server: 212.115.103.143
+  port: 443
+  uuid: 81fca083-427c-4832-b8c8-b6186ce544ee
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: red.sorixset.ir
+- name: 🇹🇷 土耳其 (Turkey) 03 - xiaohe
+  type: vless
   server: 188.132.174.62
   port: 42238
   uuid: d63b4d0c-dbec-403a-8597-8b4ab557337d
@@ -17,20 +38,6 @@ proxies:
     path: /websocket
     headers:
       Host: 188.132.174.62
-- name: 🇹🇷 土耳其 (Turkey) 02 - xiaohe
-  type: ss
-  server: tr.subscriptionservice.ir
-  port: 2089
-  cipher: chacha20-ietf-poly1305
-  password: lZZzfo1mqH7PqnloAogdi2XBhlgiofMy
-  udp: true
-- name: 🇹🇷 土耳其 (Turkey) 03 - xiaohe
-  type: ss
-  server: tr.subscriptionservice.ir
-  port: 2089
-  cipher: chacha20-ietf-poly1305
-  password: lZZzfo1mqH7PqnloAogdi2XBhlgiofMy
-  udp: true
 - name: 🇹🇷 土耳其 (Turkey) 04 - xiaohe
   type: vless
   server: 188.132.174.62
@@ -44,6 +51,20 @@ proxies:
     path: /websocket
     headers:
       Host: 188.132.174.62
+- name: 🇹🇷 土耳其 (Turkey) 05 - xiaohe
+  type: vless
+  server: still-bar-5702.vpnetwork3567.workers.dev
+  port: 443
+  uuid: 963A4918-A630-29DA-A873-093CDF8AD784
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: still-bar-5702.vpnetwork3567.workers.dev
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: still-bar-5702.vpnetwork3567.workers.dev
 proxy-groups:
 - name: PROXIES
   type: select
@@ -53,6 +74,7 @@ proxy-groups:
   - 🇹🇷 土耳其 (Turkey) 02 - xiaohe
   - 🇹🇷 土耳其 (Turkey) 03 - xiaohe
   - 🇹🇷 土耳其 (Turkey) 04 - xiaohe
+  - 🇹🇷 土耳其 (Turkey) 05 - xiaohe
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -62,5 +84,6 @@ proxy-groups:
   - 🇹🇷 土耳其 (Turkey) 02 - xiaohe
   - 🇹🇷 土耳其 (Turkey) 03 - xiaohe
   - 🇹🇷 土耳其 (Turkey) 04 - xiaohe
+  - 🇹🇷 土耳其 (Turkey) 05 - xiaohe
 rules:
 - MATCH,PROXIES

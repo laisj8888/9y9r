@@ -6,19 +6,6 @@ log-level: info
 proxies:
 - name: 🇸🇦 SA 01 - xiaohe
   type: vless
-  server: platform128.golnamakcert.top
-  port: 80
-  uuid: e13cf851-b4fd-413b-8d49-146e6eb8e5d4
-  udp: true
-  tls: false
-  skip-cert-verify: true
-  network: ws
-  ws-opts:
-    path: /platform128
-    headers:
-      Host: platform128.halalkhor.info
-- name: 🇸🇦 SA 02 - xiaohe
-  type: vless
   server: 81.208.170.142
   port: 1500
   uuid: e332f028-d343-5b44-8016-b3130f39e133
@@ -29,6 +16,19 @@ proxies:
     public-key: VQxVgczORkbSNdDrkNOYs6zMBINpViztTKDuWCeQsVE
   servername: www.ebay.com
   client-fingerprint: random
+- name: 🇸🇦 SA 02 - xiaohe
+  type: vless
+  server: 149.104.94.148
+  port: 80
+  uuid: e13cf851-b4fd-413b-8d49-146e6eb8e5d4
+  udp: true
+  tls: false
+  skip-cert-verify: true
+  network: ws
+  ws-opts:
+    path: /platform128
+    headers:
+      Host: platform128.halalkhor.info
 proxy-groups:
 - name: PROXIES
   type: select

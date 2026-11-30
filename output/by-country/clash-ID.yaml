@@ -6,88 +6,28 @@ log-level: info
 proxies:
 - name: 🇮🇩 ID 01 - xiaohe
   type: vless
-  server: id1vpn.jagoanip.my.id
+  server: 130.94.95.126
   port: 443
-  uuid: c3d91e48-6d7c-406d-aea3-b99c575dcd80
+  uuid: ed94398f-893f-40c6-b14c-bf02b5f6be16
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: id1vpn.jagoanip.my.id
-  network: ws
-  ws-opts:
-    path: /vless
-    headers:
-      Host: id1vpn.jagoanip.my.id
+  reality-opts:
+    public-key: UT9tFQOdy54SeW_tg-XQN3QkGYoWUpO_88XFXijkrXc
+  servername: navi.bankrate.com
+  client-fingerprint: chrome
 - name: 🇮🇩 ID 02 - xiaohe
   type: vless
-  server: 110.232.84.214
+  server: 130.94.95.126
   port: 443
-  uuid: c3d91e48-6d7c-406d-aea3-b99c575dcd80
+  uuid: ed94398f-893f-40c6-b14c-bf02b5f6be16
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: id1vpn.jagoanip.my.id
-  network: ws
-  ws-opts:
-    path: /vless
-    headers:
-      Host: id1vpn.jagoanip.my.id
-- name: 🇮🇩 ID 03 - xiaohe
-  type: vless
-  server: id1vpn.jagoanip.my.id
-  port: 443
-  uuid: c3d91e48-6d7c-406d-aea3-b99c575dcd80
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: id1vpn.jagoanip.my.id
-  network: ws
-  ws-opts:
-    path: /vless
-    headers:
-      Host: id1vpn.jagoanip.my.id
-- name: 🇮🇩 ID 04 - xiaohe
-  type: vless
-  server: 188.114.98.0
-  port: 443
-  uuid: c3d91e48-6d7c-406d-aea3-b99c575dcd80
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: id1vpn.jagoanip.my.id
-  network: ws
-  ws-opts:
-    path: /vless
-    headers:
-      Host: id1vpn.jagoanip.my.id
-- name: 🇮🇩 ID 05 - xiaohe
-  type: vless
-  server: 188.114.98.0
-  port: 443
-  uuid: c3d91e48-6d7c-406d-aea3-b99c575dcd80
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: id1vpn.jagoanip.my.id
-  network: ws
-  ws-opts:
-    path: /vless
-    headers:
-      Host: id1vpn.jagoanip.my.id
-- name: 🇮🇩 ID 06 - xiaohe
-  type: vless
-  server: 110.232.84.214
-  port: 443
-  uuid: c3d91e48-6d7c-406d-aea3-b99c575dcd80
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: id1vpn.jagoanip.my.id
-  network: ws
-  ws-opts:
-    path: /vless
-    headers:
-      Host: id1vpn.jagoanip.my.id
+  reality-opts:
+    public-key: UT9tFQOdy54SeW_tg-XQN3QkGYoWUpO_88XFXijkrXc
+  servername: navi.bankrate.com
+  client-fingerprint: chrome
 proxy-groups:
 - name: PROXIES
   type: select
@@ -95,10 +35,6 @@ proxy-groups:
   - AUTO
   - 🇮🇩 ID 01 - xiaohe
   - 🇮🇩 ID 02 - xiaohe
-  - 🇮🇩 ID 03 - xiaohe
-  - 🇮🇩 ID 04 - xiaohe
-  - 🇮🇩 ID 05 - xiaohe
-  - 🇮🇩 ID 06 - xiaohe
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -106,9 +42,5 @@ proxy-groups:
   proxies:
   - 🇮🇩 ID 01 - xiaohe
   - 🇮🇩 ID 02 - xiaohe
-  - 🇮🇩 ID 03 - xiaohe
-  - 🇮🇩 ID 04 - xiaohe
-  - 🇮🇩 ID 05 - xiaohe
-  - 🇮🇩 ID 06 - xiaohe
 rules:
 - MATCH,PROXIES

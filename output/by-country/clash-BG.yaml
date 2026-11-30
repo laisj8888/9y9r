@@ -45,7 +45,7 @@ proxies:
   ws-opts:
     path: /ws
     headers:
-      Host: packs.plumstatic.com
+      Host: 213.183.53.49
 - name: 🇧🇬 BG 04 - xiaohe
   type: vless
   server: 213.183.45.22
@@ -58,6 +58,90 @@ proxies:
     public-key: zYInNWfdberQjmXg79-wQj4xy58QA-7d3bglSNq0nE0
   servername: www.mozilla.org
   client-fingerprint: firefox
+- name: 🇧🇬 BG 05 - xiaohe
+  type: vless
+  server: 213.183.53.49
+  port: 8465
+  uuid: 9708a7c5-cf08-454c-bde8-c2100d854b56
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: packs.plumstatic.com
+  network: ws
+  ws-opts:
+    path: /ws
+    headers:
+      Host: 213.183.53.49
+- name: 🇧🇬 BG 06 - xiaohe
+  type: vless
+  server: 213.183.53.49
+  port: 8465
+  uuid: 9708a7c5-cf08-454c-bde8-c2100d854b56
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: packs.plumstatic.com
+  network: ws
+  ws-opts:
+    path: /ws
+    headers:
+      Host: 213.183.53.49
+- name: 🇧🇬 BG 07 - xiaohe
+  type: vless
+  server: 213.183.53.49
+  port: 8465
+  uuid: 9708a7c5-cf08-454c-bde8-c2100d854b56
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: packs.plumstatic.com
+  network: ws
+  ws-opts:
+    path: /ws
+    headers:
+      Host: 213.183.53.49
+- name: 🇧🇬 BG 08 - xiaohe
+  type: vless
+  server: 213.183.53.49
+  port: 8465
+  uuid: 9708a7c5-cf08-454c-bde8-c2100d854b56
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: packs.plumstatic.com
+  network: ws
+  ws-opts:
+    path: /ws
+    headers:
+      Host: packs.plumstatic.com
+- name: 🇧🇬 BG 09 - xiaohe
+  type: vless
+  server: 213.183.53.49
+  port: 8465
+  uuid: 9708a7c5-cf08-454c-bde8-c2100d854b56
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: packs.plumstatic.com
+  network: ws
+  ws-opts:
+    path: /ws
+    headers:
+      Host: 213.183.53.49
+- name: 🇧🇬 BG 10 - xiaohe
+  type: vless
+  server: 213.183.53.49
+  port: 8465
+  uuid: 9708a7c5-cf08-454c-bde8-c2100d854b56
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: packs.plumstatic.com
+  network: ws
+  ws-opts:
+    path: /ws
+    headers:
+      Host: packs.plumstatic.com
 proxy-groups:
 - name: PROXIES
   type: select
@@ -67,6 +151,12 @@ proxy-groups:
   - 🇧🇬 BG 02 - xiaohe
   - 🇧🇬 BG 03 - xiaohe
   - 🇧🇬 BG 04 - xiaohe
+  - 🇧🇬 BG 05 - xiaohe
+  - 🇧🇬 BG 06 - xiaohe
+  - 🇧🇬 BG 07 - xiaohe
+  - 🇧🇬 BG 08 - xiaohe
+  - 🇧🇬 BG 09 - xiaohe
+  - 🇧🇬 BG 10 - xiaohe
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -76,5 +166,11 @@ proxy-groups:
   - 🇧🇬 BG 02 - xiaohe
   - 🇧🇬 BG 03 - xiaohe
   - 🇧🇬 BG 04 - xiaohe
+  - 🇧🇬 BG 05 - xiaohe
+  - 🇧🇬 BG 06 - xiaohe
+  - 🇧🇬 BG 07 - xiaohe
+  - 🇧🇬 BG 08 - xiaohe
+  - 🇧🇬 BG 09 - xiaohe
+  - 🇧🇬 BG 10 - xiaohe
 rules:
 - MATCH,PROXIES
