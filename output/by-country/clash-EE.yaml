@@ -6,41 +6,29 @@ log-level: info
 proxies:
 - name: 🇪🇪 EE 01 - xiaohe
   type: vless
-  server: 5d0319t.nl7.h1clayd.click
+  server: rezblheru5ds.8cznx9eeukls.workers.dev
   port: 443
-  uuid: cda0862a-0f87-4be9-8ed8-1d0c9e382839
+  uuid: 50414e45-4c5f-5a45-5553-3491f38fc8f6
   udp: true
   tls: true
   skip-cert-verify: true
-  reality-opts:
-    public-key: l-GzBDuNuhnjxoRlZqKvT7jAt_sbVAxhGFsAttO5kXs
-  servername: 5d0319t.nl7.h1clayd.click
-  client-fingerprint: chrome
-- name: 🇪🇪 EE 02 - xiaohe
-  type: vless
-  server: 5d0319t.nl7.h1clayd.click
-  port: 443
-  uuid: cda0862a-0f87-4be9-8ed8-1d0c9e382839
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  reality-opts:
-    public-key: l-GzBDuNuhnjxoRlZqKvT7jAt_sbVAxhGFsAttO5kXs
-  servername: 5d0319t.nl7.h1clayd.click
-  client-fingerprint: firefox
+  servername: rezblheru5ds.8cznx9eeukls.workers.dev
+  network: ws
+  ws-opts:
+    path: /stream/PANEL_ZEUS/3491f38fc8f6/loc-0
+    headers:
+      Host: rezblheru5ds.8cznx9eeukls.workers.dev
 proxy-groups:
 - name: PROXIES
   type: select
   proxies:
   - AUTO
   - 🇪🇪 EE 01 - xiaohe
-  - 🇪🇪 EE 02 - xiaohe
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
   interval: 300
   proxies:
   - 🇪🇪 EE 01 - xiaohe
-  - 🇪🇪 EE 02 - xiaohe
 rules:
 - MATCH,PROXIES
