@@ -6,16 +6,13 @@ log-level: info
 proxies:
 - name: 🇵🇱 PL 01 - xiaohe
   type: vless
-  server: 196.196.148.247
+  server: 144.31.171.12
   port: 443
-  uuid: d667b167-9fb1-46b9-a1fc-0893028bc8da
+  uuid: 9c26c094-b48e-4be7-9c91-f960daace09a
   udp: true
   tls: true
   skip-cert-verify: true
-  reality-opts:
-    public-key: pEyJlQvRSBJYTJDa04wUUE2lxhaQ-RS-tsjKCw8Jjl8
-  servername: 6bab49t.pl4.h1clayd.click
-  client-fingerprint: firefox
+  servername: pl2.omgcloud.ru
 - name: 🇵🇱 PL 02 - xiaohe
   type: vless
   server: 144.31.171.12
@@ -27,38 +24,17 @@ proxies:
   servername: pl2.omgcloud.ru
 - name: 🇵🇱 PL 03 - xiaohe
   type: vless
-  server: 95e489t.pl17.h1clayd.shop
+  server: 191.217.253.12
   port: 443
-  uuid: e3a5bf36-5607-4fc7-bd56-a11d335e204b
+  uuid: 6dd17e9f-5b7c-466d-a53a-7c30f5dc8338
   udp: true
   tls: true
   skip-cert-verify: true
   reality-opts:
-    public-key: tLuVW5LqFhQhjS23o7qxFzBABF_wqm_IOz_G9oKcoz4
-  servername: 95e489t.pl17.h1clayd.shop
+    public-key: fNfokzklCF4l_c8k8PciOCjm5ecNoF_sNLjEtaO-xzI
+  servername: 191.217.253.12
   client-fingerprint: chrome
 - name: 🇵🇱 PL 04 - xiaohe
-  type: vless
-  server: 144.31.171.12
-  port: 443
-  uuid: 9c26c094-b48e-4be7-9c91-f960daace09a
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: pl2.omgcloud.ru
-- name: 🇵🇱 PL 05 - xiaohe
-  type: vless
-  server: 201.8.64.17
-  port: 443
-  uuid: e3a5bf36-5607-4fc7-bd56-a11d335e204b
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  reality-opts:
-    public-key: tLuVW5LqFhQhjS23o7qxFzBABF_wqm_IOz_G9oKcoz4
-  servername: 95e489t.pl17.h1clayd.shop
-  client-fingerprint: firefox
-- name: 🇵🇱 PL 06 - xiaohe
   type: vless
   server: 191.217.253.12
   port: 443
@@ -70,31 +46,7 @@ proxies:
     public-key: fNfokzklCF4l_c8k8PciOCjm5ecNoF_sNLjEtaO-xzI
   servername: 191.217.253.12
   client-fingerprint: chrome
-- name: 🇵🇱 PL 07 - xiaohe
-  type: vless
-  server: 196.196.148.247
-  port: 443
-  uuid: d667b167-9fb1-46b9-a1fc-0893028bc8da
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  reality-opts:
-    public-key: pEyJlQvRSBJYTJDa04wUUE2lxhaQ-RS-tsjKCw8Jjl8
-  servername: 6bab49t.pl4.h1clayd.click
-  client-fingerprint: chrome
-- name: 🇵🇱 PL 08 - xiaohe
-  type: vless
-  server: 196.196.148.247
-  port: 443
-  uuid: d667b167-9fb1-46b9-a1fc-0893028bc8da
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  reality-opts:
-    public-key: pEyJlQvRSBJYTJDa04wUUE2lxhaQ-RS-tsjKCw8Jjl8
-  servername: 6bab49t.pl4.h1clayd.click
-  client-fingerprint: firefox
-- name: 🇵🇱 PL 09 - xiaohe
+- name: 🇵🇱 PL 05 - xiaohe
   type: vless
   server: 144.31.171.12
   port: 443
@@ -103,7 +55,25 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: pl2.omgcloud.ru
-- name: 🇵🇱 PL 10 - xiaohe
+- name: 🇵🇱 PL 06 - xiaohe
+  type: vless
+  server: 144.31.171.12
+  port: 443
+  uuid: 9c26c094-b48e-4be7-9c91-f960daace09a
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: pl2.omgcloud.ru
+- name: 🇵🇱 PL 07 - xiaohe
+  type: vless
+  server: 144.31.171.12
+  port: 443
+  uuid: 9c26c094-b48e-4be7-9c91-f960daace09a
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: pl2.omgcloud.ru
+- name: 🇵🇱 PL 08 - xiaohe
   type: vless
   server: 144.31.171.12
   port: 443
@@ -125,8 +95,6 @@ proxy-groups:
   - 🇵🇱 PL 06 - xiaohe
   - 🇵🇱 PL 07 - xiaohe
   - 🇵🇱 PL 08 - xiaohe
-  - 🇵🇱 PL 09 - xiaohe
-  - 🇵🇱 PL 10 - xiaohe
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -140,7 +108,5 @@ proxy-groups:
   - 🇵🇱 PL 06 - xiaohe
   - 🇵🇱 PL 07 - xiaohe
   - 🇵🇱 PL 08 - xiaohe
-  - 🇵🇱 PL 09 - xiaohe
-  - 🇵🇱 PL 10 - xiaohe
 rules:
 - MATCH,PROXIES

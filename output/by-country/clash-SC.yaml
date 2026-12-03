@@ -14,12 +14,14 @@ proxies:
   skip-cert-verify: true
   servername: de5.omgcloud.ru
 - name: 🇸🇨 SC 02 - xiaohe
-  type: ss
-  server: 45.207.207.25
+  type: vless
+  server: 45.145.56.134
   port: 443
-  cipher: aes-256-gcm
-  password: gj1+XKulKV0nmw6IThckOkkJh5DSM7+C
+  uuid: 881ae950-6a86-491e-aa90-7087d243637c
   udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: de5.omgcloud.ru
 - name: 🇸🇨 SC 03 - xiaohe
   type: vless
   server: 45.145.56.134
@@ -31,64 +33,6 @@ proxies:
   servername: de5.omgcloud.ru
 - name: 🇸🇨 SC 04 - xiaohe
   type: vless
-  server: 45.145.56.134
-  port: 443
-  uuid: 881ae950-6a86-491e-aa90-7087d243637c
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: de5.omgcloud.ru
-- name: 🇸🇨 SC 05 - xiaohe
-  type: vless
-  server: 21fe89t.de19.h1clayd.click
-  port: 443
-  uuid: c36ff30a-6f32-46e0-bb2f-fc2f64b0e21f
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  reality-opts:
-    public-key: h2M18On2dp9syLnPQJ0-sMvN1RBQNdGh5I8hQEWR4Do
-  servername: 21fe89t.de19.h1clayd.click
-  client-fingerprint: chrome
-- name: 🇸🇨 SC 06 - xiaohe
-  type: ss
-  server: 45.207.207.25
-  port: 443
-  cipher: aes-256-gcm
-  password: gj1+XKulKV0nmw6IThckOkkJh5DSM7+C
-  udp: true
-- name: 🇸🇨 SC 07 - xiaohe
-  type: vless
-  server: 45.145.56.134
-  port: 443
-  uuid: 881ae950-6a86-491e-aa90-7087d243637c
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: de5.omgcloud.ru
-- name: 🇸🇨 SC 08 - xiaohe
-  type: vless
-  server: 45.145.56.134
-  port: 443
-  uuid: 881ae950-6a86-491e-aa90-7087d243637c
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: de5.omgcloud.ru
-- name: 🇸🇨 SC 09 - xiaohe
-  type: vless
-  server: 21fe89t.de19.h1clayd.click
-  port: 443
-  uuid: c36ff30a-6f32-46e0-bb2f-fc2f64b0e21f
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  reality-opts:
-    public-key: h2M18On2dp9syLnPQJ0-sMvN1RBQNdGh5I8hQEWR4Do
-  servername: 21fe89t.de19.h1clayd.click
-  client-fingerprint: firefox
-- name: 🇸🇨 SC 10 - xiaohe
-  type: vless
   server: 196.196.148.85
   port: 443
   uuid: cda0862a-0f87-4be9-8ed8-1d0c9e382839
@@ -98,7 +42,34 @@ proxies:
   reality-opts:
     public-key: l-GzBDuNuhnjxoRlZqKvT7jAt_sbVAxhGFsAttO5kXs
   servername: 5d0319t.nl7.h1clayd.click
-  client-fingerprint: firefox
+  client-fingerprint: chrome
+- name: 🇸🇨 SC 05 - xiaohe
+  type: vless
+  server: 45.145.56.134
+  port: 443
+  uuid: 881ae950-6a86-491e-aa90-7087d243637c
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: de5.omgcloud.ru
+- name: 🇸🇨 SC 06 - xiaohe
+  type: vless
+  server: 45.145.56.134
+  port: 443
+  uuid: 881ae950-6a86-491e-aa90-7087d243637c
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: de5.omgcloud.ru
+- name: 🇸🇨 SC 07 - xiaohe
+  type: vless
+  server: 45.145.56.134
+  port: 443
+  uuid: 881ae950-6a86-491e-aa90-7087d243637c
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: de5.omgcloud.ru
 proxy-groups:
 - name: PROXIES
   type: select
@@ -111,9 +82,6 @@ proxy-groups:
   - 🇸🇨 SC 05 - xiaohe
   - 🇸🇨 SC 06 - xiaohe
   - 🇸🇨 SC 07 - xiaohe
-  - 🇸🇨 SC 08 - xiaohe
-  - 🇸🇨 SC 09 - xiaohe
-  - 🇸🇨 SC 10 - xiaohe
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -126,8 +94,5 @@ proxy-groups:
   - 🇸🇨 SC 05 - xiaohe
   - 🇸🇨 SC 06 - xiaohe
   - 🇸🇨 SC 07 - xiaohe
-  - 🇸🇨 SC 08 - xiaohe
-  - 🇸🇨 SC 09 - xiaohe
-  - 🇸🇨 SC 10 - xiaohe
 rules:
 - MATCH,PROXIES
