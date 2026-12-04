@@ -6,13 +6,17 @@ log-level: info
 proxies:
 - name: 🇫🇮 FI 01 - xiaohe
   type: vless
-  server: 46.62.152.237
-  port: 8009
-  uuid: d5d738da-85e7-5ed0-fad0-491488c77ccf
+  server: 45.144.234.157
+  port: 14430
+  uuid: 59b0d30e-9b29-4fda-a35c-b2901ec32db7
   udp: true
-  tls: true
+  tls: false
   skip-cert-verify: true
-  servername: hy.cksurge.ir
+  network: ws
+  ws-opts:
+    path: /vless
+    headers:
+      Host: 45.144.234.157
 - name: 🇫🇮 FI 02 - xiaohe
   type: vless
   server: 45.144.234.157
@@ -28,31 +32,19 @@ proxies:
       Host: 45.144.234.157
 - name: 🇫🇮 FI 03 - xiaohe
   type: vless
-  server: 45.144.234.157
-  port: 14430
-  uuid: 59b0d30e-9b29-4fda-a35c-b2901ec32db7
+  server: mail3.besttotaldns.com
+  port: 443
+  uuid: 18fe142e-1522-47ae-af55-bd8daf627320
   udp: true
-  tls: false
+  tls: true
   skip-cert-verify: true
+  servername: mail3.besttotaldns.com
   network: ws
   ws-opts:
-    path: /vless
+    path: /wo9a5v3jcz
     headers:
-      Host: 45.144.234.157
+      Host: mail3.besttotaldns.com
 - name: 🇫🇮 FI 04 - xiaohe
-  type: vless
-  server: 45.144.234.157
-  port: 14430
-  uuid: 59b0d30e-9b29-4fda-a35c-b2901ec32db7
-  udp: true
-  tls: false
-  skip-cert-verify: true
-  network: ws
-  ws-opts:
-    path: /vless
-    headers:
-      Host: 45.144.234.157
-- name: 🇫🇮 FI 05 - xiaohe
   type: vless
   server: 46.62.152.237
   port: 8009
@@ -61,6 +53,20 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: hy.cksurge.ir
+- name: 🇫🇮 FI 05 - xiaohe
+  type: vless
+  server: mail3.besttotaldns.com
+  port: 443
+  uuid: 18fe142e-1522-47ae-af55-bd8daf627320
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: mail3.besttotaldns.com
+  network: ws
+  ws-opts:
+    path: /wo9a5v3jcz
+    headers:
+      Host: mail3.besttotaldns.com
 proxy-groups:
 - name: PROXIES
   type: select
