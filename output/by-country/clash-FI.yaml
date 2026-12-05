@@ -6,18 +6,16 @@ log-level: info
 proxies:
 - name: 🇫🇮 FI 01 - xiaohe
   type: vless
-  server: 77.232.140.7
+  server: 164.5.225.125
   port: 443
-  uuid: 50414e45-4c5f-5a45-5553-5a447647929f
+  uuid: 1921f41b-3860-4a73-93c1-2d89e7b44b0b
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: bbz1x6eau6gs.88bahpu62r.workers.dev
-  network: ws
-  ws-opts:
-    path: /stream/PANEL_ZEUS/5a447647929f
-    headers:
-      Host: bbz1x6eau6gs.88bahpu62r.workers.dev
+  reality-opts:
+    public-key: 9e1s10bsHZ6Vj7yNyMOvwi0M-94A8REhBIOke_zJFRY
+  servername: 55661dt.nl9.hopnode.icu
+  client-fingerprint: firefox
 - name: 🇫🇮 FI 02 - xiaohe
   type: vless
   server: 45.144.234.157
@@ -59,18 +57,25 @@ proxies:
       Host: 45.144.234.157
 - name: 🇫🇮 FI 05 - xiaohe
   type: vless
-  server: 77.232.140.7
-  port: 443
-  uuid: 50414e45-4c5f-5a45-5553-5a447647929f
+  server: 46.62.152.237
+  port: 8009
+  uuid: d5d738da-85e7-5ed0-fad0-491488c77ccf
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: bbz1x6eau6gs.88bahpu62r.workers.dev
-  network: ws
-  ws-opts:
-    path: /stream/PANEL_ZEUS/5a447647929f
-    headers:
-      Host: bbz1x6eau6gs.88bahpu62r.workers.dev
+  servername: hy.cksurge.ir
+- name: 🇫🇮 FI 06 - xiaohe
+  type: vless
+  server: a7dc6bg.pl7.nodegate.club
+  port: 443
+  uuid: fa68695f-0b9a-444b-9c7a-654cdc44203d
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  reality-opts:
+    public-key: e_DBXMJpVp1FfGFvggVtOIrwXmQQQ7s7Hitd5qAah1U
+  servername: a7dc6bg.pl7.nodegate.club
+  client-fingerprint: firefox
 proxy-groups:
 - name: PROXIES
   type: select
@@ -81,6 +86,7 @@ proxy-groups:
   - 🇫🇮 FI 03 - xiaohe
   - 🇫🇮 FI 04 - xiaohe
   - 🇫🇮 FI 05 - xiaohe
+  - 🇫🇮 FI 06 - xiaohe
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -91,5 +97,6 @@ proxy-groups:
   - 🇫🇮 FI 03 - xiaohe
   - 🇫🇮 FI 04 - xiaohe
   - 🇫🇮 FI 05 - xiaohe
+  - 🇫🇮 FI 06 - xiaohe
 rules:
 - MATCH,PROXIES
