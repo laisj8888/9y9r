@@ -15,6 +15,18 @@ proxies:
   reality-opts:
     public-key: VQxVgczORkbSNdDrkNOYs6zMBINpViztTKDuWCeQsVE
   servername: www.ebay.com
+  client-fingerprint: chrome
+- name: 🇸🇦 SA 02 - xiaohe
+  type: vless
+  server: 81.208.170.142
+  port: 1500
+  uuid: e332f028-d343-5b44-8016-b3130f39e133
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  reality-opts:
+    public-key: VQxVgczORkbSNdDrkNOYs6zMBINpViztTKDuWCeQsVE
+  servername: www.ebay.com
   client-fingerprint: random
 proxy-groups:
 - name: PROXIES
@@ -22,11 +34,13 @@ proxy-groups:
   proxies:
   - AUTO
   - 🇸🇦 SA 01 - xiaohe
+  - 🇸🇦 SA 02 - xiaohe
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
   interval: 300
   proxies:
   - 🇸🇦 SA 01 - xiaohe
+  - 🇸🇦 SA 02 - xiaohe
 rules:
 - MATCH,PROXIES
