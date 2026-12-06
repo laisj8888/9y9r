@@ -15,32 +15,8 @@ proxies:
   reality-opts:
     public-key: 2hV4TY2ygvQ7ISa5o4u_FUKXzlIhLgbsScE8M1h0m3Y
   servername: m.vk.com
-  client-fingerprint: edge
-- name: 🇱🇻 LV 02 - xiaohe
-  type: vless
-  server: 45.38.143.210
-  port: 30584
-  uuid: cebc5f19-18d9-48e6-9029-fb4b04caf393
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  reality-opts:
-    public-key: 2hV4TY2ygvQ7ISa5o4u_FUKXzlIhLgbsScE8M1h0m3Y
-  servername: m.vk.com
-  client-fingerprint: chrome
-- name: 🇱🇻 LV 03 - xiaohe
-  type: vless
-  server: 45.38.143.210
-  port: 30584
-  uuid: cebc5f19-18d9-48e6-9029-fb4b04caf393
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  reality-opts:
-    public-key: 2hV4TY2ygvQ7ISa5o4u_FUKXzlIhLgbsScE8M1h0m3Y
-  servername: m.vk.com
   client-fingerprint: firefox
-- name: 🇱🇻 LV 04 - xiaohe
+- name: 🇱🇻 LV 02 - xiaohe
   type: vless
   server: dl.plumstatic.com
   port: 443
@@ -54,6 +30,32 @@ proxies:
     path: /ws
     headers:
       Host: dl.plumstatic.com
+- name: 🇱🇻 LV 03 - xiaohe
+  type: vless
+  server: s3.plumstatic.com
+  port: 443
+  uuid: eae7dbe5-2ccf-46e1-88fd-dc6106c26ecf
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: s3.plumstatic.com
+  network: ws
+  ws-opts:
+    path: /ws
+    headers:
+      Host: s3.plumstatic.com
+- name: 🇱🇻 LV 04 - xiaohe
+  type: vless
+  server: 45.38.143.210
+  port: 30584
+  uuid: cebc5f19-18d9-48e6-9029-fb4b04caf393
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  reality-opts:
+    public-key: 2hV4TY2ygvQ7ISa5o4u_FUKXzlIhLgbsScE8M1h0m3Y
+  servername: m.vk.com
+  client-fingerprint: chrome
 - name: 🇱🇻 LV 05 - xiaohe
   type: vless
   server: s3.plumstatic.com
@@ -68,6 +70,32 @@ proxies:
     path: /ws
     headers:
       Host: s3.plumstatic.com
+- name: 🇱🇻 LV 06 - xiaohe
+  type: vless
+  server: 45.38.143.210
+  port: 30584
+  uuid: cebc5f19-18d9-48e6-9029-fb4b04caf393
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  reality-opts:
+    public-key: 2hV4TY2ygvQ7ISa5o4u_FUKXzlIhLgbsScE8M1h0m3Y
+  servername: m.vk.com
+  client-fingerprint: edge
+- name: 🇱🇻 LV 07 - xiaohe
+  type: vless
+  server: dl.plumstatic.com
+  port: 443
+  uuid: eae7dbe5-2ccf-46e1-88fd-dc6106c26ecf
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: dl.plumstatic.com
+  network: ws
+  ws-opts:
+    path: /ws
+    headers:
+      Host: dl.plumstatic.com
 proxy-groups:
 - name: PROXIES
   type: select
@@ -78,6 +106,8 @@ proxy-groups:
   - 🇱🇻 LV 03 - xiaohe
   - 🇱🇻 LV 04 - xiaohe
   - 🇱🇻 LV 05 - xiaohe
+  - 🇱🇻 LV 06 - xiaohe
+  - 🇱🇻 LV 07 - xiaohe
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -88,5 +118,7 @@ proxy-groups:
   - 🇱🇻 LV 03 - xiaohe
   - 🇱🇻 LV 04 - xiaohe
   - 🇱🇻 LV 05 - xiaohe
+  - 🇱🇻 LV 06 - xiaohe
+  - 🇱🇻 LV 07 - xiaohe
 rules:
 - MATCH,PROXIES
