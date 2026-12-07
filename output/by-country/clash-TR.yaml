@@ -6,10 +6,10 @@ log-level: info
 proxies:
 - name: 🇹🇷 土耳其 (Turkey) 01 - xiaohe
   type: ss
-  server: 194.87.41.228
-  port: 443
+  server: tr.subscriptionservice.ir
+  port: 2089
   cipher: chacha20-ietf-poly1305
-  password: JU2q16VbzePsdasZEbPXWT
+  password: bxatFv0WVW59HgDnZ2iJGMHdXawzT-FH
   udp: true
 - name: 🇹🇷 土耳其 (Turkey) 02 - xiaohe
   type: vless
@@ -19,13 +19,6 @@ proxies:
   udp: true
   tls: false
   skip-cert-verify: true
-- name: 🇹🇷 土耳其 (Turkey) 03 - xiaohe
-  type: ss
-  server: netherlandemg.zeromusix.top
-  port: 6464
-  cipher: chacha20-ietf-poly1305
-  password: I2a_NSONeVOie_XwIv6nNs5aZrqFpGgM
-  udp: true
 proxy-groups:
 - name: PROXIES
   type: select
@@ -33,7 +26,6 @@ proxy-groups:
   - AUTO
   - 🇹🇷 土耳其 (Turkey) 01 - xiaohe
   - 🇹🇷 土耳其 (Turkey) 02 - xiaohe
-  - 🇹🇷 土耳其 (Turkey) 03 - xiaohe
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -41,6 +33,5 @@ proxy-groups:
   proxies:
   - 🇹🇷 土耳其 (Turkey) 01 - xiaohe
   - 🇹🇷 土耳其 (Turkey) 02 - xiaohe
-  - 🇹🇷 土耳其 (Turkey) 03 - xiaohe
 rules:
 - MATCH,PROXIES

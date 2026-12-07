@@ -6,19 +6,30 @@ log-level: info
 proxies:
 - name: 🇫🇮 FI 01 - xiaohe
   type: vless
-  server: 77.232.140.7
+  server: 45.144.234.157
+  port: 14430
+  uuid: 59b0d30e-9b29-4fda-a35c-b2901ec32db7
+  udp: true
+  tls: false
+  skip-cert-verify: true
+  network: ws
+  ws-opts:
+    path: /vless
+    headers:
+      Host: 45.144.234.157
+- name: 🇫🇮 FI 02 - xiaohe
+  type: vless
+  server: 76574ct.nl8.h1clayd.click
   port: 443
-  uuid: 50414e45-4c5f-5a45-5553-5a447647929f
+  uuid: cda0862a-0f87-4be9-8ed8-1d0c9e382839
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: bbz1x6eau6gs.88bahpu62r.workers.dev
-  network: ws
-  ws-opts:
-    path: /stream/PANEL_ZEUS/5a447647929f
-    headers:
-      Host: bbz1x6eau6gs.88bahpu62r.workers.dev
-- name: 🇫🇮 FI 02 - xiaohe
+  reality-opts:
+    public-key: 9zW5lTDbs9svY-lzlPp-pq0j2Sr6g031SY0E-3xSHDc
+  servername: 76574ct.nl8.h1clayd.click
+  client-fingerprint: chrome
+- name: 🇫🇮 FI 03 - xiaohe
   type: vless
   server: 45.144.234.157
   port: 14430
@@ -31,148 +42,20 @@ proxies:
     path: /vless
     headers:
       Host: 45.144.234.157
-- name: 🇫🇮 FI 03 - xiaohe
-  type: vless
-  server: 104.21.57.43
-  port: 80
-  uuid: 9f1d1576-30a9-4234-a268-0c9156abdb95
-  udp: true
-  tls: false
-  skip-cert-verify: true
-  network: ws
-  ws-opts:
-    path: /ws
-    headers:
-      Host: fi-edge-1.vn-3465d4b6.workers.dev
 - name: 🇫🇮 FI 04 - xiaohe
   type: vless
-  server: 196.196.204.137
+  server: 76574ct.nl8.h1clayd.click
   port: 443
-  uuid: 26843758-24de-4f76-b5d0-624038e353c4
+  uuid: cda0862a-0f87-4be9-8ed8-1d0c9e382839
   udp: true
   tls: true
   skip-cert-verify: true
   reality-opts:
-    public-key: 3wFF83gtIA0sXj-6GGCAa--oQbSr0MVUj0FBc-0QmiE
-  servername: 71b840t.de7.h1clayd.click
+    public-key: 9zW5lTDbs9svY-lzlPp-pq0j2Sr6g031SY0E-3xSHDc
+  servername: 76574ct.nl8.h1clayd.click
   client-fingerprint: firefox
 - name: 🇫🇮 FI 05 - xiaohe
   type: vless
-  server: 648bddt.fi6.hopnode.icu
-  port: 443
-  uuid: fa68695f-0b9a-444b-9c7a-654cdc44203d
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  reality-opts:
-    public-key: rI00yc9GPRRtLLpiG1ni1Cx1_AM-UruH0Mp6zKm8ZTY
-  servername: 648bddt.fi6.hopnode.icu
-  client-fingerprint: chrome
-- name: 🇫🇮 FI 06 - xiaohe
-  type: vless
-  server: 77.232.140.7
-  port: 443
-  uuid: 50414e45-4c5f-5a45-5553-5a447647929f
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: bbz1x6eau6gs.88bahpu62r.workers.dev
-  network: ws
-  ws-opts:
-    path: /stream/PANEL_ZEUS/5a447647929f
-    headers:
-      Host: bbz1x6eau6gs.88bahpu62r.workers.dev
-- name: 🇫🇮 FI 07 - xiaohe
-  type: vless
-  server: 648bddt.fi6.hopnode.icu
-  port: 443
-  uuid: fa68695f-0b9a-444b-9c7a-654cdc44203d
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  reality-opts:
-    public-key: rI00yc9GPRRtLLpiG1ni1Cx1_AM-UruH0Mp6zKm8ZTY
-  servername: 648bddt.fi6.hopnode.icu
-  client-fingerprint: random
-- name: 🇫🇮 FI 08 - xiaohe
-  type: vless
-  server: 162.159.135.42
-  port: 80
-  uuid: 9f1d1576-30a9-4234-a268-0c9156abdb95
-  udp: true
-  tls: false
-  skip-cert-verify: true
-  network: ws
-  ws-opts:
-    path: /ws
-    headers:
-      Host: fi-edge-3.vn-f6fcec78.workers.dev
-- name: 🇫🇮 FI 09 - xiaohe
-  type: vless
-  server: 172.66.43.130
-  port: 80
-  uuid: 9f1d1576-30a9-4234-a268-0c9156abdb95
-  udp: true
-  tls: false
-  skip-cert-verify: true
-  network: ws
-  ws-opts:
-    path: /ws
-    headers:
-      Host: fi-edge-3.vn-f6fcec78.workers.dev
-- name: 🇫🇮 FI 10 - xiaohe
-  type: vless
-  server: 164.5.225.148
-  port: 443
-  uuid: 2da4ad05-f029-43a1-927c-fa50b817f2b5
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  reality-opts:
-    public-key: 2_itmOTpMV6mdf7neUmSvT1Joigr-LNfJlcnroDLSzw
-  servername: d0c101t.nl28.nodegate.club
-  client-fingerprint: firefox
-- name: 🇫🇮 FI 11 - xiaohe
-  type: vless
-  server: 172.67.188.168
-  port: 80
-  uuid: 9f1d1576-30a9-4234-a268-0c9156abdb95
-  udp: true
-  tls: false
-  skip-cert-verify: true
-  network: ws
-  ws-opts:
-    path: /ws
-    headers:
-      Host: fi-edge-3.vn-f6fcec78.workers.dev
-- name: 🇫🇮 FI 12 - xiaohe
-  type: vless
-  server: 104.26.10.228
-  port: 80
-  uuid: 9f1d1576-30a9-4234-a268-0c9156abdb95
-  udp: true
-  tls: false
-  skip-cert-verify: true
-  network: ws
-  ws-opts:
-    path: /ws
-    headers:
-      Host: fi-edge-2.vn-a572f4f8.workers.dev
-- name: 🇫🇮 FI 13 - xiaohe
-  type: vless
-  server: 104.18.2.2
-  port: 80
-  uuid: 9f1d1576-30a9-4234-a268-0c9156abdb95
-  udp: true
-  tls: false
-  skip-cert-verify: true
-  network: ws
-  ws-opts:
-    path: /ws
-    headers:
-      Host: fi-edge-1.vn-3465d4b6.workers.dev
-- name: 🇫🇮 FI 14 - xiaohe
-  type: vless
   server: 45.144.234.157
   port: 14430
   uuid: 59b0d30e-9b29-4fda-a35c-b2901ec32db7
@@ -184,45 +67,15 @@ proxies:
     path: /vless
     headers:
       Host: 45.144.234.157
-- name: 🇫🇮 FI 15 - xiaohe
+- name: 🇫🇮 FI 06 - xiaohe
   type: vless
-  server: 104.18.2.2
-  port: 80
-  uuid: 9f1d1576-30a9-4234-a268-0c9156abdb95
+  server: static.237.152.62.46.clients.your-server.de
+  port: 8009
+  uuid: d5d738da-85e7-5ed0-fad0-491488c77ccf
   udp: true
-  tls: false
+  tls: true
   skip-cert-verify: true
-  network: ws
-  ws-opts:
-    path: /ws
-    headers:
-      Host: fi-edge-2.vn-a572f4f8.workers.dev
-- name: 🇫🇮 FI 16 - xiaohe
-  type: vless
-  server: 172.67.188.168
-  port: 80
-  uuid: 9f1d1576-30a9-4234-a268-0c9156abdb95
-  udp: true
-  tls: false
-  skip-cert-verify: true
-  network: ws
-  ws-opts:
-    path: /ws
-    headers:
-      Host: fi-edge-2.vn-a572f4f8.workers.dev
-- name: 🇫🇮 FI 17 - xiaohe
-  type: vless
-  server: 104.17.148.22
-  port: 80
-  uuid: 9f1d1576-30a9-4234-a268-0c9156abdb95
-  udp: true
-  tls: false
-  skip-cert-verify: true
-  network: ws
-  ws-opts:
-    path: /ws
-    headers:
-      Host: fi-edge-1.vn-3465d4b6.workers.dev
+  servername: static.237.152.62.46.clients.your-server.de
 proxy-groups:
 - name: PROXIES
   type: select
@@ -234,17 +87,6 @@ proxy-groups:
   - 🇫🇮 FI 04 - xiaohe
   - 🇫🇮 FI 05 - xiaohe
   - 🇫🇮 FI 06 - xiaohe
-  - 🇫🇮 FI 07 - xiaohe
-  - 🇫🇮 FI 08 - xiaohe
-  - 🇫🇮 FI 09 - xiaohe
-  - 🇫🇮 FI 10 - xiaohe
-  - 🇫🇮 FI 11 - xiaohe
-  - 🇫🇮 FI 12 - xiaohe
-  - 🇫🇮 FI 13 - xiaohe
-  - 🇫🇮 FI 14 - xiaohe
-  - 🇫🇮 FI 15 - xiaohe
-  - 🇫🇮 FI 16 - xiaohe
-  - 🇫🇮 FI 17 - xiaohe
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -256,16 +98,5 @@ proxy-groups:
   - 🇫🇮 FI 04 - xiaohe
   - 🇫🇮 FI 05 - xiaohe
   - 🇫🇮 FI 06 - xiaohe
-  - 🇫🇮 FI 07 - xiaohe
-  - 🇫🇮 FI 08 - xiaohe
-  - 🇫🇮 FI 09 - xiaohe
-  - 🇫🇮 FI 10 - xiaohe
-  - 🇫🇮 FI 11 - xiaohe
-  - 🇫🇮 FI 12 - xiaohe
-  - 🇫🇮 FI 13 - xiaohe
-  - 🇫🇮 FI 14 - xiaohe
-  - 🇫🇮 FI 15 - xiaohe
-  - 🇫🇮 FI 16 - xiaohe
-  - 🇫🇮 FI 17 - xiaohe
 rules:
 - MATCH,PROXIES

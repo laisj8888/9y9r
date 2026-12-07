@@ -34,20 +34,6 @@ proxies:
       Host: assets2.plumstatic.com
 - name: 🇧🇬 BG 03 - xiaohe
   type: vless
-  server: assets2.plumstatic.com
-  port: 443
-  uuid: eae7dbe5-2ccf-46e1-88fd-dc6106c26ecf
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: assets2.plumstatic.com
-  network: ws
-  ws-opts:
-    path: /ws
-    headers:
-      Host: assets2.plumstatic.com
-- name: 🇧🇬 BG 04 - xiaohe
-  type: vless
   server: mirror.plumstatic.com
   port: 443
   uuid: eae7dbe5-2ccf-46e1-88fd-dc6106c26ecf
@@ -60,6 +46,20 @@ proxies:
     path: /ws
     headers:
       Host: mirror.plumstatic.com
+- name: 🇧🇬 BG 04 - xiaohe
+  type: vless
+  server: assets2.plumstatic.com
+  port: 443
+  uuid: eae7dbe5-2ccf-46e1-88fd-dc6106c26ecf
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: assets2.plumstatic.com
+  network: ws
+  ws-opts:
+    path: /ws
+    headers:
+      Host: assets2.plumstatic.com
 proxy-groups:
 - name: PROXIES
   type: select
