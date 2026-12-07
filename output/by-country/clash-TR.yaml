@@ -5,13 +5,38 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇹🇷 土耳其 (Turkey) 01 - xiaohe
-  type: ss
-  server: tr.subscriptionservice.ir
-  port: 2089
-  cipher: chacha20-ietf-poly1305
-  password: bxatFv0WVW59HgDnZ2iJGMHdXawzT-FH
+  type: vmess
+  server: video.mahabadtana2.shop
+  port: 443
+  uuid: 402347fc-ef05-4f26-9926-7d5acbedf00d
+  alterId: 0
+  cipher: auto
   udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: video.mahabadtana2.shop
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: video.mahabadtana2.shop
 - name: 🇹🇷 土耳其 (Turkey) 02 - xiaohe
+  type: vmess
+  server: video.mahabadtana2.shop
+  port: 443
+  uuid: 402347fc-ef05-4f26-9926-7d5acbedf00d
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: video.mahabadtana2.shop
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: video.mahabadtana2.shop
+- name: 🇹🇷 土耳其 (Turkey) 03 - xiaohe
   type: vless
   server: 188.132.174.237
   port: 44309
@@ -19,13 +44,6 @@ proxies:
   udp: true
   tls: false
   skip-cert-verify: true
-- name: 🇹🇷 土耳其 (Turkey) 03 - xiaohe
-  type: ss
-  server: tr.subscriptionservice.ir
-  port: 2089
-  cipher: chacha20-ietf-poly1305
-  password: T199MCnogZBKi0QJdcSgUnoL3U9wl7t1
-  udp: true
 proxy-groups:
 - name: PROXIES
   type: select
