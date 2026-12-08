@@ -33,7 +33,7 @@ proxies:
   reality-opts:
     public-key: l-GzBDuNuhnjxoRlZqKvT7jAt_sbVAxhGFsAttO5kXs
   servername: 5d0319t.nl7.h1clayd.click
-  client-fingerprint: firefox
+  client-fingerprint: chrome
 - name: 🇸🇨 SC 04 - xiaohe
   type: vless
   server: 45.145.56.45
@@ -54,16 +54,13 @@ proxies:
   servername: 45.145.56.78
 - name: 🇸🇨 SC 06 - xiaohe
   type: vless
-  server: 196.196.148.227
+  server: 45.145.56.45
   port: 443
-  uuid: 2d0e52a0-2600-46a2-9b98-14ac868ce341
+  uuid: c23c9520-ae93-4380-8328-921fd7bedc5f
   udp: true
   tls: true
   skip-cert-verify: true
-  reality-opts:
-    public-key: N9wHuvC1zMMFD704if4BR6IkKfSXDSraM4QvDs6Dk2k
-  servername: 6d0d3ct.se5.h1clayd.shop
-  client-fingerprint: chrome
+  servername: 45.145.56.78
 - name: 🇸🇨 SC 07 - xiaohe
   type: vless
   server: 45.145.56.45
@@ -75,16 +72,13 @@ proxies:
   servername: 45.145.56.78
 - name: 🇸🇨 SC 08 - xiaohe
   type: vless
-  server: 196.242.3.9
+  server: 45.145.56.45
   port: 443
-  uuid: e3a5bf36-5607-4fc7-bd56-a11d335e204b
+  uuid: c23c9520-ae93-4380-8328-921fd7bedc5f
   udp: true
   tls: true
   skip-cert-verify: true
-  reality-opts:
-    public-key: 9XQoqN7-WFqEQyy7qCfnduEISTbInIc3O-JOCB7PM2w
-  servername: c12d96t.es7.h1clayd.click
-  client-fingerprint: chrome
+  servername: 45.145.56.78
 - name: 🇸🇨 SC 09 - xiaohe
   type: vless
   server: 45.145.56.45
@@ -96,13 +90,16 @@ proxies:
   servername: 45.145.56.78
 - name: 🇸🇨 SC 10 - xiaohe
   type: vless
-  server: 45.145.56.45
+  server: 196.196.148.85
   port: 443
-  uuid: c23c9520-ae93-4380-8328-921fd7bedc5f
+  uuid: cda0862a-0f87-4be9-8ed8-1d0c9e382839
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: 45.145.56.78
+  reality-opts:
+    public-key: l-GzBDuNuhnjxoRlZqKvT7jAt_sbVAxhGFsAttO5kXs
+  servername: 5d0319t.nl7.h1clayd.click
+  client-fingerprint: chrome
 - name: 🇸🇨 SC 11 - xiaohe
   type: vless
   server: 45.145.56.45
@@ -113,24 +110,6 @@ proxies:
   skip-cert-verify: true
   servername: 45.145.56.78
 - name: 🇸🇨 SC 12 - xiaohe
-  type: vless
-  server: 45.145.56.45
-  port: 443
-  uuid: c23c9520-ae93-4380-8328-921fd7bedc5f
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: 45.145.56.78
-- name: 🇸🇨 SC 13 - xiaohe
-  type: vless
-  server: 45.145.56.45
-  port: 443
-  uuid: c23c9520-ae93-4380-8328-921fd7bedc5f
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: 45.145.56.78
-- name: 🇸🇨 SC 14 - xiaohe
   type: vless
   server: 45.145.56.45
   port: 443
@@ -156,8 +135,6 @@ proxy-groups:
   - 🇸🇨 SC 10 - xiaohe
   - 🇸🇨 SC 11 - xiaohe
   - 🇸🇨 SC 12 - xiaohe
-  - 🇸🇨 SC 13 - xiaohe
-  - 🇸🇨 SC 14 - xiaohe
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -175,7 +152,5 @@ proxy-groups:
   - 🇸🇨 SC 10 - xiaohe
   - 🇸🇨 SC 11 - xiaohe
   - 🇸🇨 SC 12 - xiaohe
-  - 🇸🇨 SC 13 - xiaohe
-  - 🇸🇨 SC 14 - xiaohe
 rules:
 - MATCH,PROXIES

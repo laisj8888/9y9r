@@ -20,6 +20,20 @@ proxies:
       Host: mirror.plumstatic.com
 - name: 🇧🇬 BG 02 - xiaohe
   type: vless
+  server: mirror.plumstatic.com
+  port: 443
+  uuid: eae7dbe5-2ccf-46e1-88fd-dc6106c26ecf
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: mirror.plumstatic.com
+  network: ws
+  ws-opts:
+    path: /ws
+    headers:
+      Host: mirror.plumstatic.com
+- name: 🇧🇬 BG 03 - xiaohe
+  type: vless
   server: assets2.plumstatic.com
   port: 443
   uuid: eae7dbe5-2ccf-46e1-88fd-dc6106c26ecf
@@ -32,7 +46,7 @@ proxies:
     path: /ws
     headers:
       Host: assets2.plumstatic.com
-- name: 🇧🇬 BG 03 - xiaohe
+- name: 🇧🇬 BG 04 - xiaohe
   type: vless
   server: mirror.plumstatic.com
   port: 443
@@ -46,7 +60,35 @@ proxies:
     path: /ws
     headers:
       Host: mirror.plumstatic.com
-- name: 🇧🇬 BG 04 - xiaohe
+- name: 🇧🇬 BG 05 - xiaohe
+  type: vless
+  server: assets2.plumstatic.com
+  port: 443
+  uuid: eae7dbe5-2ccf-46e1-88fd-dc6106c26ecf
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: assets2.plumstatic.com
+  network: ws
+  ws-opts:
+    path: /ws
+    headers:
+      Host: assets2.plumstatic.com
+- name: 🇧🇬 BG 06 - xiaohe
+  type: vless
+  server: mirror.plumstatic.com
+  port: 443
+  uuid: eae7dbe5-2ccf-46e1-88fd-dc6106c26ecf
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: mirror.plumstatic.com
+  network: ws
+  ws-opts:
+    path: /ws
+    headers:
+      Host: mirror.plumstatic.com
+- name: 🇧🇬 BG 07 - xiaohe
   type: vless
   server: assets2.plumstatic.com
   port: 443
@@ -69,6 +111,9 @@ proxy-groups:
   - 🇧🇬 BG 02 - xiaohe
   - 🇧🇬 BG 03 - xiaohe
   - 🇧🇬 BG 04 - xiaohe
+  - 🇧🇬 BG 05 - xiaohe
+  - 🇧🇬 BG 06 - xiaohe
+  - 🇧🇬 BG 07 - xiaohe
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -78,5 +123,8 @@ proxy-groups:
   - 🇧🇬 BG 02 - xiaohe
   - 🇧🇬 BG 03 - xiaohe
   - 🇧🇬 BG 04 - xiaohe
+  - 🇧🇬 BG 05 - xiaohe
+  - 🇧🇬 BG 06 - xiaohe
+  - 🇧🇬 BG 07 - xiaohe
 rules:
 - MATCH,PROXIES

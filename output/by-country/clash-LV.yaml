@@ -43,7 +43,7 @@ proxies:
   reality-opts:
     public-key: 2hV4TY2ygvQ7ISa5o4u_FUKXzlIhLgbsScE8M1h0m3Y
   servername: m.vk.com
-  client-fingerprint: chrome
+  client-fingerprint: firefox
 - name: 🇱🇻 LV 04 - xiaohe
   type: vless
   server: dl.plumstatic.com
@@ -55,7 +55,7 @@ proxies:
   servername: dl.plumstatic.com
   network: ws
   ws-opts:
-    path: /ws
+    path: /ws#TELEGRAM--MARAMBASHI--MARAMBASHI--MARAMBASHI--MARAMBASHI?ed=2560
     headers:
       Host: dl.plumstatic.com
 - name: 🇱🇻 LV 05 - xiaohe
@@ -72,6 +72,62 @@ proxies:
     path: /ws
     headers:
       Host: dl.plumstatic.com
+- name: 🇱🇻 LV 06 - xiaohe
+  type: vless
+  server: dl.plumstatic.com
+  port: 443
+  uuid: eae7dbe5-2ccf-46e1-88fd-dc6106c26ecf
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: dl.plumstatic.com
+  network: ws
+  ws-opts:
+    path: /ws
+    headers:
+      Host: dl.plumstatic.com
+- name: 🇱🇻 LV 07 - xiaohe
+  type: vless
+  server: s3.plumstatic.com
+  port: 443
+  uuid: eae7dbe5-2ccf-46e1-88fd-dc6106c26ecf
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: s3.plumstatic.com
+  network: ws
+  ws-opts:
+    path: /ws
+    headers:
+      Host: s3.plumstatic.com
+- name: 🇱🇻 LV 08 - xiaohe
+  type: vless
+  server: dl.plumstatic.com
+  port: 443
+  uuid: eae7dbe5-2ccf-46e1-88fd-dc6106c26ecf
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: dl.plumstatic.com
+  network: ws
+  ws-opts:
+    path: /ws
+    headers:
+      Host: dl.plumstatic.com
+- name: 🇱🇻 LV 09 - xiaohe
+  type: vless
+  server: s3.plumstatic.com
+  port: 443
+  uuid: eae7dbe5-2ccf-46e1-88fd-dc6106c26ecf
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: s3.plumstatic.com
+  network: ws
+  ws-opts:
+    path: /ws
+    headers:
+      Host: s3.plumstatic.com
 proxy-groups:
 - name: PROXIES
   type: select
@@ -82,6 +138,10 @@ proxy-groups:
   - 🇱🇻 LV 03 - xiaohe
   - 🇱🇻 LV 04 - xiaohe
   - 🇱🇻 LV 05 - xiaohe
+  - 🇱🇻 LV 06 - xiaohe
+  - 🇱🇻 LV 07 - xiaohe
+  - 🇱🇻 LV 08 - xiaohe
+  - 🇱🇻 LV 09 - xiaohe
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -92,5 +152,9 @@ proxy-groups:
   - 🇱🇻 LV 03 - xiaohe
   - 🇱🇻 LV 04 - xiaohe
   - 🇱🇻 LV 05 - xiaohe
+  - 🇱🇻 LV 06 - xiaohe
+  - 🇱🇻 LV 07 - xiaohe
+  - 🇱🇻 LV 08 - xiaohe
+  - 🇱🇻 LV 09 - xiaohe
 rules:
 - MATCH,PROXIES
