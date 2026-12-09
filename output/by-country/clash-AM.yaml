@@ -4,29 +4,29 @@ allow-lan: true
 mode: rule
 log-level: info
 proxies:
-- name: 🇨🇿 CZ 01 - xiaohe
+- name: 🇦🇲 AM 01 - xiaohe
   type: vless
-  server: 95.182.80.144
-  port: 8443
-  uuid: 2db97b2a-8ce7-484c-99b2-51d96e563937
+  server: 157.228.64.73
+  port: 443
+  uuid: aa96f68a-f7db-5d37-a071-de1e5216228e
   udp: true
   tls: true
   skip-cert-verify: true
   reality-opts:
-    public-key: yIpL6HUCUCvLQFSqgDwVGKW6V-w5DnRqItA8nwd3VCI
-  servername: www.speedtest.net
-  client-fingerprint: chrome
+    public-key: 2YpmJrld7oOhI76U0LaU-orxCmPiyWKztRZctECUSR8
+  servername: aera-reserve.duckdns.org
+  client-fingerprint: firefox
 proxy-groups:
 - name: PROXIES
   type: select
   proxies:
   - AUTO
-  - 🇨🇿 CZ 01 - xiaohe
+  - 🇦🇲 AM 01 - xiaohe
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
   interval: 300
   proxies:
-  - 🇨🇿 CZ 01 - xiaohe
+  - 🇦🇲 AM 01 - xiaohe
 rules:
 - MATCH,PROXIES
