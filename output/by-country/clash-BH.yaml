@@ -6,6 +6,13 @@ log-level: info
 proxies:
 - name: 🇧🇭 BH 01 - xiaohe
   type: ss
+  server: 16.192.160.83
+  port: 21655
+  cipher: 2022-blake3-aes-256-gcm
+  password: xsJ1P6STGKfIMQeEYxV7nz/89/4UARIulGK8gpJ5OnU=:0iv4j7EdPy80EPDNTH1phHEr7nFGA3Ciuw2di1+FURw=
+  udp: true
+- name: 🇧🇭 BH 02 - xiaohe
+  type: ss
   server: credit.last-man-app.tokenized.name
   port: 21655
   cipher: 2022-blake3-aes-256-gcm
@@ -17,11 +24,13 @@ proxy-groups:
   proxies:
   - AUTO
   - 🇧🇭 BH 01 - xiaohe
+  - 🇧🇭 BH 02 - xiaohe
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
   interval: 300
   proxies:
   - 🇧🇭 BH 01 - xiaohe
+  - 🇧🇭 BH 02 - xiaohe
 rules:
 - MATCH,PROXIES
